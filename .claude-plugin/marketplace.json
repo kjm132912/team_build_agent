@@ -1,0 +1,14 @@
+{
+  "name": "team-build-agent",
+  "description": "좋은 모델이 설계·검토하고 저렴한 모델이 단순 작성을 맡는 Claude Code 에이전트 팀",
+  "owner": {
+    "name": "kjm132912"
+  },
+  "plugins": [
+    {
+      "name": "team-build",
+      "description": "opus가 설계·코드 검토, sonnet이 단순 작성을 맡는 code-writer / code-reviewer 서브에이전트와 /team-build 명령",
+      "source": "./plugins/team-build"
+    }
+  ]
+}

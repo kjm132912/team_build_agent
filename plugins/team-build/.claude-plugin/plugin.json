@@ -1,0 +1,11 @@
+{
+  "name": "team-build",
+  "version": "0.1.0",
+  "description": "opus가 설계·코드 검토, sonnet이 단순 작성을 맡는 code-writer / code-reviewer 서브에이전트와 /team-build 명령",
+  "author": {
+    "name": "kjm132912"
+  },
+  "homepage": "https://github.com/kjm132912/team_build_agent",
+  "repository": "https://github.com/kjm132912/team_build_agent",
+  "license": "MIT"
+}
